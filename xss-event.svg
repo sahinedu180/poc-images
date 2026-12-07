@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500">
+<rect width="500" height="500" fill="red"/>
+<text x="10" y="50" font-size="30" fill="white" onclick="alert(document.domain)">Click Me</text>
+<a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="javascript:alert(document.domain)"><text x="10" y="100" font-size="20">JS Link</text></a>
+<set attributeName="onmouseover" to="alert(document.domain)"/>
+<animate onbegin="alert(document.domain)" attributeName="x" dur="1s"/>
+<image href="x" onerror="alert(document.domain)"/>
+</svg>

